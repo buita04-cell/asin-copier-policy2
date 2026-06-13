@@ -1,0 +1,1 @@
+# asin-copier-policy2
